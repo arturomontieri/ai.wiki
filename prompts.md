@@ -11,7 +11,7 @@ create a story about colosseum. use google 3d tiles, create 3 slides: slide 1 zo
 create a story about climate change with 1 slide, using historical temperature over rome OK
 
 
-_______________________________________________________________
+
 create a story about climate change.
 
 in slide 1 use a google 3d tiles over rome, zoom over colosseum and add a long description of the history of rome
@@ -19,7 +19,9 @@ in slide 2 use a temperature forecast with globe rotation
 in slide 3 use a compare between historical temperature and historical humidity over rome
 in slide 4 use a sentinel-2 cloudless baselayer over a cesium world terrain and add a carbon monoxide forecast
 in slide 5 visualize global dust forecast over sentinel-2 cloudless
-_______________________________________________________________
+
+
+
 
 create a story about sea ice thickness
 
